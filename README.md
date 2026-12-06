@@ -22,7 +22,7 @@ I built a Wazuh SOC home lab with a Windows Server Active Directory domain contr
 4. Installed Wazuh agents on the Windows endpoints and the Ubuntu server.
 5. Installed Sysmon on the Windows machines and configured the agent to collect Sysmon events.
 6. Verified that events reach the Wazuh dashboard.
-7. Wrote custom detection rules and triggered test scenarios (failed logons, account lockouts).
+7. Triggered test scenarios (failed logons, account lockouts) to validate Wazuh's built-in Windows authentication rules (60122, 60104, 60204).
 
 <img width="314" height="280" alt="Wazuh agent configuration collecting Sysmon events" src="https://github.com/user-attachments/assets/e26be8bc-1388-40c6-8656-e7dc641f0d0b" />
 
